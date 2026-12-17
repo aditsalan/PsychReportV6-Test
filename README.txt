@@ -1,3 +1,11 @@
+PSYCHREPORT V6.2.2 — PERBAIKAN TEMPLATE LAYANAN & TANDA TANGAN
+- Seluruh field layanan (tanggal, sesi, psikolog, input, dan textarea) mengikuti jenis dokumen.
+- Label formulir diperbarui sesuai template yang dipilih.
+- Ruang tanda tangan dibuat terlihat dengan kotak garis putus-putus pada pratinjau/cetak PDF.
+- Cache PWA diperbarui untuk V6.2.2.
+
+CATATAN: Uji hanya dengan data fiktif. Pengujian runtime Safari dan validasi keamanan tetap diperlukan.
+
 
 PEMBARUAN V6.2.1 — IDENTITAS DAN TANDA TANGAN PSIKOLOG
 - Formulir konseling dan MHCU kini menyediakan kolom nama psikolog penanggung jawab/pemeriksa.
