@@ -1,3 +1,20 @@
+
+PEMBARUAN V6.2.1 — IDENTITAS DAN TANDA TANGAN PSIKOLOG
+- Formulir konseling dan MHCU kini menyediakan kolom nama psikolog penanggung jawab/pemeriksa.
+- Pratinjau dan PDF menampilkan blok tanda tangan dengan ruang kosong untuk tanda tangan basah setelah dicetak.
+- Nama psikolog disimpan bersama dokumen terkait. Dokumen lama yang dibuat sebelum pembaruan dapat menampilkan placeholder nama psikolog.
+- Ruang tanda tangan ini bukan tanda tangan elektronik tersertifikasi dan tidak menandatangani dokumen secara digital.
+
+PSYCHREPORT V6.2 — RUANG SERAYA
+
+Pembaruan V6.2:
+- Form konseling berubah mengikuti jenis dokumen yang dipilih.
+- Form MHCU membedakan lembar internal dan ringkasan untuk peserta.
+- Pratinjau/PDF menggunakan urutan dan judul bagian khusus setiap jenis dokumen.
+- Label dokumen dipetakan ke Bahasa Indonesia.
+
+Catatan: versi ini masih prototipe. Uji hanya dengan data fiktif. Periksa kembali isi, batas kerahasiaan, dan kesesuaian profesional sebelum penggunaan.
+
 PSYCHREPORT V6.1 — RUANG SERAYA
 Paket pengembangan berbasis V5.2. Uji hanya dengan data fiktif.
 
